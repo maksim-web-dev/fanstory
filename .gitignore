@@ -1,0 +1,13 @@
+# Secrets and local caches
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+__pycache__/
+.DS_Store
+# Large media can be tracked externally; manifests and Markdown remain in Git.
+*.wav
+*.mp3
+*.mp4
+*.mov
